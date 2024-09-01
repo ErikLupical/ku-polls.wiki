@@ -1,7 +1,7 @@
-#Goal
+# Goal
 
-#Milestone
+# Milestone
 
-#Features
+# Features
 
-#Acceptance Criteria
+# Acceptance Criteria
