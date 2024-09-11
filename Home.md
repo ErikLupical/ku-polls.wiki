@@ -17,7 +17,7 @@ To be added.
 
 ## Project Documents
 
-All project documents are in the [Project Wiki](../../wiki/Home).
+All project documents are in the [Project Wiki](https://github.com/ErikLupical/ku-polls/wiki/Home).
 
 - [Vision](https://github.com/ErikLupical/ku-polls/wiki/Vision)
 - [Requirements](https://github.com/ErikLupical/ku-polls/wiki/Requirements)
