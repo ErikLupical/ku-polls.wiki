@@ -9,3 +9,6 @@
 8. The application will be portable with a simple installation procedure.
 
 # Non-functional Requirements
+1. Written in Python
+2. Uses the Django web framework
+3. Portable. Can be installed and run on Windows, Linux, or MacOS.
