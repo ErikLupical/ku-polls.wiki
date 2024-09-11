@@ -22,7 +22,6 @@ All project documents are in the [Project Wiki](../../wiki/Home).
 - [Vision](https://github.com/ErikLupical/ku-polls/wiki/Vision)
 - [Requirements](https://github.com/ErikLupical/ku-polls/wiki/Requirements)
 - [Project Plan](https://github.com/ErikLupical/ku-polls/wiki/Project-Plan)
-
-[Iteration 1 Plan](https://github.com/ErikLupical/ku-polls/wiki/Iteration-1-Plan)
-[Iteration 2 Plan](https://github.com/ErikLupical/ku-polls/wiki/Iteration-2-Plan) <br>
-[Iteration 3 Domain Model](https://github.com/ErikLupical/ku-polls/wiki/Iteration-3-Domain-Model)
+- [Iteration 1 Plan](https://github.com/ErikLupical/ku-polls/wiki/Iteration-1-Plan)
+- [Iteration 2 Plan](https://github.com/ErikLupical/ku-polls/wiki/Iteration-2-Plan)
+- [Iteration 3 Domain Model](https://github.com/ErikLupical/ku-polls/wiki/Iteration-3-Domain-Model)
