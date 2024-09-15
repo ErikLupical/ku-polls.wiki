@@ -12,3 +12,7 @@ Develop a robust Django-based polling application, following the comprehensive D
 - admin page where questions and choices can be edited
 
 # Acceptance Criteria
+- The polls app works as per the Django tutorial.
+- Users can view questions, and the admin can manage questions and choices.
+- Basic tests are in place and passing.
+- The website runs error-free.
