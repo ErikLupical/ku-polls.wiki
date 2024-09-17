@@ -1,45 +1,16 @@
-> This is an example Vision & Scope for KU Polls. 
-> You may use it, but you should carefully read and customize it.
-
 # KU Polls Vision and Scope
 
-Author:  James Brucker    
-Revised: 17-8-2024
+Author:  Oak Soe Htet
 
 ## Background
 
-KU staff and students often want to conduct polls or surveys
-within KU, or within an organization or group at KU.
-The polls or surveys provide input for making decisions,
-planning events, learning others' preferences, and feedback
-such an evalution form for an event.
+At KU, professors, staff, and students have all interacted with polls in various ways, whether as respondents or as poll creators. Polls are an essential tool for understanding others' opinions, preferences, or feedback, such as in course evaluation forms. They also serve as valuable instruments for researchers gathering data for studies.
 
-The most common poll or survey questions are multiple choice, 
-where the respondant selects a choice from a list of choices.
-Other common formats are ratings such as 1 to 5, and short answer items.
+While there are popular services like Google Forms or SurveyMonkey for hosting surveys, these platforms are not without their shortcomings.
 
-There are existing applications for this on the Internet,
-such as Google Forms and SurveyMonkey, but they
-have limitations or unwanted features. 
+Google Forms offers a variety of poll formats, such as multiple choice, text responses, linear scales, and checkboxes. However, it has limitations, such as the inability to set automatic start and end dates for forms, leaving poll creators responsible for manually managing them. Additionally, Google Forms has several features that can make it challenging to design and maintain certain types of polls or surveys efficiently.
 
-Google Forms provides many different poll formats, such as multiple choice,
-check box, linear scale (1-5), short answer, date selection, and choice grids.
-Some limitations are that it cannot set opening and closing date/times for poll questions,
-the poll creator must carefully set options to ensure that each user can submit only 1 response
-and be able to edit a prior response, and no way to restrict who
-can submit an answer. 
-G-Suite customers can restrict responses to their organization,
-but no finer granularity.
-
-
-SurveyMonkey has even poll question types similar to Google Forms and better formatting,
-but it is a commercial product with limits on free forms, 
-including limit on the number of survey items and number of responses.
-The survey creator can limit the total number of responses,
-IP addresses of allow respondants, or create a password (one password
-used by everyone) to limit respondants, but no way to limit based
-on domain or individual identity. 
-
+SurveyMonkey provides similar features to Google Forms, but many of these are locked behind a paywall. In the free tier, limitations like a cap on the number of forms and responses can be frustrating for poll creators, restricting their ability to manage larger or more complex surveys.
 ### Stakeholders and Their Interests
 
 | Stakeholder | Goal or Needs                                     |
