@@ -25,3 +25,4 @@ All project documents are in the [Project Wiki](https://github.com/ErikLupical/k
 - [Iteration 1 Plan](https://github.com/ErikLupical/ku-polls/wiki/Iteration-1-Plan)
 - [Iteration 2 Plan](https://github.com/ErikLupical/ku-polls/wiki/Iteration-2-Plan)
 - [Iteration 3 Plan](https://github.com/ErikLupical/ku-polls/wiki/Iteration-3-Plan)
+- [Domain Model](https://github.com/ErikLupical/ku-polls/wiki/Domain-Model)
