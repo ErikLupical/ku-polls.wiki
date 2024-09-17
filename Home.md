@@ -19,7 +19,7 @@ To be added.
 
 All project documents are in the [Project Wiki](https://github.com/ErikLupical/ku-polls/wiki/Home).
 
-- [Vision](https://github.com/ErikLupical/ku-polls/wiki/Vision)
+- [Vision and Scope](https://github.com/ErikLupical/ku-polls/wiki/Vision-and-Scope)
 - [Requirements](https://github.com/ErikLupical/ku-polls/wiki/Requirements)
 - [Project Plan](https://github.com/ErikLupical/ku-polls/wiki/Project-Plan)
 - [Iteration 1 Plan](https://github.com/ErikLupical/ku-polls/wiki/Iteration-1-Plan)
