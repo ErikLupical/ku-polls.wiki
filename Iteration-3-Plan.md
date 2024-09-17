@@ -2,9 +2,9 @@
 Improve the polls application by adding features such as logging in, single voting system and logging of events.
 
 # Milestone
--Users can registers, log in, and log out.
--Each user will al most give one vote to a poll.
--The vote of each user is documented and can be changed by the user.
+- Users can registers, log in, and log out.
+- Each user will al most give one vote to a poll.
+- The vote of each user is documented and can be changed by the user.
 
 # Features
 - Implement user authentication for voting.
